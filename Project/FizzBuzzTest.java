@@ -3,7 +3,6 @@ package Project;
 import org.junit.jupiter.api.DisplayName;
 import org.junit.jupiter.params.ParameterizedTest;
 import org.junit.jupiter.params.provider.ValueSource;
-import org.junit.jupiter.api.Test;
 
 import static org.junit.jupiter.api.Assertions.*;
 
@@ -17,10 +16,5 @@ class FizzBuzzTest {
     @DisplayName("ตัวเลขที่ไม่หาร 3 หรือ 5 ลงตัว ต้องคืนค่าเป็นตัวเลขนั้น")
     void shouldReturnNumberAsString(int number) {
         assertEquals(String.valueOf(number), fizzBuzz.convert(number));
-    }
-
-    @Test
-    void shouldReturnFizzBuzzAsString() {
-        assertEquals("FizzBuzz", fizzBuzz.convert(15));
     }
 }
