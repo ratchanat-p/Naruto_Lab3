@@ -1,3 +1,7 @@
+Author: เกียรติพงษ์ เผดิมศักดิ์
+
+My personal quote: Nothing is absolute
+
 Author: รัชนาท ประเสริฐศิลป์
 
 My personal quote: ก้าวไปบนวิถีแห่งสวรรค์ เพื่อปกครองทุกสิ่ง
