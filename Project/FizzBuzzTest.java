@@ -24,4 +24,12 @@ class FizzBuzzTest {
     void shouldReturnFizzWhenDivisibleBy3(int number) {
         assertEquals("Fizz", fizzBuzz.convert(number));
     }
+
+        // ---------- Buzz ----------
+    @ParameterizedTest(name = "{0} -> Buzz")
+    @ValueSource(ints = {5, 10, 20, 25, 35, 40, 50, 55, 65, 70, 80, 85, 95, 100})
+    @DisplayName("ตัวเลขที่หาร 5 ลงตัว (แต่ไม่หาร 3) ต้องคืนค่า Buzz")
+    void shouldReturnBuzzWhenDivisibleBy5(int number) {
+        assertEquals("Buzz", fizzBuzz.convert(number));
+    }
 }
