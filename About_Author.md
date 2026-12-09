@@ -1,6 +1,17 @@
+
+Author: อนุชา ประมาระตา
+
+My personal quote: Never give up.
+
+Don't wait for something outside of yourself to make your dream comes true.
+
+Semester 2/2569
+
+
 Author: เกียรติพงษ์ เผดิมศักดิ์
 
 My personal quote: Nothing is absolute
+
 
 Author: รัชนาท ประเสริฐศิลป์
 
