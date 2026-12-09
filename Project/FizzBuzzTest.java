@@ -10,7 +10,7 @@ class FizzBuzzTest {
 
     private final FizzBuzz fizzBuzz = new FizzBuzz();
 
-    // ---------- กรณีทั่วไป: ไม่หาร 3 หรือ 5 ----------
+        // ---------- กรณีทั่วไป: ไม่หาร 3 หรือ 5 ----------
     @ParameterizedTest(name = "{0} -> \"{0}\"")
     @ValueSource(ints = {1, 2, 4, 7, 8, 11, 13, 14, 16, 98})
     @DisplayName("ตัวเลขที่ไม่หาร 3 หรือ 5 ลงตัว ต้องคืนค่าเป็นตัวเลขนั้น")
@@ -31,5 +31,13 @@ class FizzBuzzTest {
     @DisplayName("ตัวเลขที่หาร 5 ลงตัว (แต่ไม่หาร 3) ต้องคืนค่า Buzz")
     void shouldReturnBuzzWhenDivisibleBy5(int number) {
         assertEquals("Buzz", fizzBuzz.convert(number));
+    }
+
+        // ---------- FizzBuzz ----------
+    @ParameterizedTest(name = "{0} -> FizzBuzz")
+    @ValueSource(ints = {15, 30, 45, 60, 75, 90})
+    @DisplayName("ตัวเลขที่หารทั้ง 3 และ 5 ลงตัว ต้องคืนค่า FizzBuzz")
+    void shouldReturnFizzBuzzWhenDivisibleBy3And5(int number) {
+        assertEquals("FizzBuzz", fizzBuzz.convert(number));
     }
 }
