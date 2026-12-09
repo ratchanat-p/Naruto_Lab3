@@ -1,9 +1,9 @@
 package Project;
 
 public class FizzBuzz {
-    public String convert(int n){
-        if (n % 3 == 0)
+    public String convert(int number){
+        if (number % 3 == 0)
             return "Fizz";
-        return String.valueOf(n);
+        return String.valueOf(number);
     }
 }
