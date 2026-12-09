@@ -17,4 +17,11 @@ class FizzBuzzTest {
     void shouldReturnNumberAsString(int number) {
         assertEquals(String.valueOf(number), fizzBuzz.convert(number));
     }
+        // ---------- Fizz ----------
+    @ParameterizedTest(name = "{0} -> Fizz")
+    @ValueSource(ints = {3, 6, 9, 12, 18, 21, 99})
+    @DisplayName("ตัวเลขที่หาร 3 ลงตัว (แต่ไม่หาร 5) ต้องคืนค่า Fizz")
+    void shouldReturnFizzWhenDivisibleBy3(int number) {
+        assertEquals("Fizz", fizzBuzz.convert(number));
+    }
 }
